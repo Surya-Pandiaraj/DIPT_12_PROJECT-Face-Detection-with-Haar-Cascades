@@ -91,7 +91,7 @@ plt.axis('off')
 plt.show()
 ```
 
-# OUTPUT:
+## OUTPUT:
 
 <img width="596" height="567" alt="image" src="https://github.com/user-attachments/assets/8ba140c4-e80a-4c37-8562-f74a94beb0bd" />
 <img width="515" height="535" alt="image" src="https://github.com/user-attachments/assets/84faaee7-cf97-485f-89ef-dec4e93b0e1d" />
@@ -133,7 +133,7 @@ plt.imshow(cv2.cvtColor(result_image, cv2.COLOR_BGR2RGB))
 plt.title("Handwriting Detection")
 plt.axis('off')
 ```
-# OUTPUT:
+## OUTPUT:
 <img width="686" height="373" alt="image" src="https://github.com/user-attachments/assets/34a82d7c-d2e0-4be0-af54-a5ba757c534f" />
 <img width="690" height="377" alt="image" src="https://github.com/user-attachments/assets/1cd70822-1424-4cae-8233-1749a111f1ae" />
 <img width="693" height="367" alt="image" src="https://github.com/user-attachments/assets/6a94acd0-e863-4912-972e-5f8ea1f52ff0" />
@@ -185,10 +185,10 @@ plt.axis('off')
 plt.show()
 
 ```
-# OUTPUT:
+## OUTPUT:
 <img width="1017" height="513" alt="image" src="https://github.com/user-attachments/assets/a237f2a8-c032-497e-8fda-b9bd366623ad" />
 <img width="655" height="537" alt="image" src="https://github.com/user-attachments/assets/8e4fe428-886b-4ba9-999d-8e4cbf05d61b" />
 
 
-# RESULT:
+## RESULT:
 Thus face detection using haar cascades has been executed sucessfully.
